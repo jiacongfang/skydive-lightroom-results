@@ -1,0 +1,392 @@
+{
+  "benchmark": "Skydive Lightroom Computer-Use Benchmark",
+  "track": "Track2_TextInstruction",
+  "description": "24 diverse bilingual (ZH/EN) text-driven photo retouching tasks over 15 screened MIT-Adobe FiveK DNG files, systematically covering Global grading, Local lighting/vignette/masking, Film grain, and Prompt-style/Constraint diversity.",
+  "total_tasks": 24,
+  "coverage_summary": {
+    "tiers": {
+      "TierA_NaturalVibe": 6,
+      "TierB_ArtDirection": 6,
+      "TierC_MultiMaskTechnical": 6,
+      "TierD_ConstrainedControl": 6
+    },
+    "local_mechanisms": [
+      "Sky Mask",
+      "Subject Mask",
+      "Background / Inverted Subject Mask",
+      "Radial Gradient (Directional Sunbeam / Spotlight / Halation Glow)",
+      "Linear Gradient (Foreground Burn / Sky Drama / Side Light)",
+      "Brush / Local Selective Dodge & Burn",
+      "Color / Luminance Range Mask",
+      "Post-Crop Vignette (Heavy, Subtle, Zero-Vignette Control)"
+    ],
+    "grain_levels": [
+      "Heavy Gritty 35mm / High-ISO",
+      "Medium Organic Film (Portra / Gold)",
+      "Subtle Fine Editorial",
+      "Zero Grain Clean Commercial Control"
+    ]
+  },
+  "tasks": [
+    {
+      "task_id": "T2_01",
+      "content_file": "Content/a0175-KE_-1376.dng",
+      "scene": "Coastal harbor village framed by foreground trees, misty bay with sailboats, white house and orange poppies",
+      "tier": "TierA_NaturalVibe",
+      "style_tag": "Moody Nordic Coastal Film",
+      "prompt_zh": "把这张海湾风景修出阴郁静谧的北欧电影感：整体偏冷青灰、暗部稍微带点胶片褪色发灰的质感；前景的树丛和草地四周自然压暗形成暗角，把视线引到中间起雾的海湾和白色小屋，海湾稍微提亮一点更有通透层次，最后加一层细腻的胶片颗粒。",
+      "prompt_en": "Edit this coastal harbor scene into a quiet, moody Nordic cinema look: shift global colors toward cool desaturated teal-slate with subtly lifted matte blacks; naturally darken the framing foreground trees and grass into an organic vignette that pulls the eye toward the misty bay and white house; give the foggy harbor gentle tonal clarity and lift, and finish with fine analog film grain.",
+      "axes": {
+        "global": ["Cool cyan-slate WB", "Muted greens & blues HSL", "Lifted matte black tone curve", "Subtle contrast"],
+        "local_lighting_mask_vignette": ["Foreground/edge Linear or Radial vignette darkening trees & grass", "Local mask/radial lift & subtle dehaze on misty harbor & white house"],
+        "grain": "Fine subtle film grain (Amount ~20-30, Size ~25)"
+      },
+      "expected_lr_tools": ["Basic", "Tone Curve", "Color Mixer (HSL)", "Masking (Radial Gradient / Linear Gradient)", "Effects (Vignette, Grain)"]
+    },
+    {
+      "task_id": "T2_02",
+      "content_file": "Content/a0175-KE_-1376.dng",
+      "scene": "Coastal harbor village with misty bay and white house",
+      "tier": "TierC_MultiMaskTechnical",
+      "style_tag": "Warm Golden-Hour Sunbeam Coastal",
+      "prompt_zh": "按以下分层光影思路精修这张海湾照片：（1）全局校正为温柔的夏日夕阳暖调，轻微拉高阴影保留草地细节；（2）新建天空蒙版，给雾气弥漫的天空压低一点曝光并注入柔和的暖橘粉色余晖；（3）在画面右上角树冠缝隙处拉一个大羽化径向渐变，模拟斜射进来的金色逆光光晕（提高色温、轻微降清晰度、提一点去朦胧负值制造柔光雾感）；（4）底部用线性渐变轻微压暗草地稳住重心，不加粗重暗角，仅加极轻微的细颗粒（约15）。",
+      "prompt_en": "Retouch this harbor landscape using a layered lighting workflow: (1) establish a warm late-summer golden-hour base globally while gently lifting shadows to retain foliage detail; (2) add a Sky Mask to slightly lower sky exposure and infuse soft warm peach-amber twilight tones; (3) create a heavily feathered Radial Gradient from the upper-right canopy gap to simulate directional golden sunlight bloom (raise Temp, slightly reduce Clarity and Dehaze for dreamy halation); (4) add a subtle bottom Linear Gradient to ground the foreground grass; avoid heavy vignette and apply only very delicate fine grain (~15).",
+      "axes": {
+        "global": ["Warm golden WB", "Balanced shadow lift", "Soft summer HSL"],
+        "local_lighting_mask_vignette": ["Sky Mask (exposure burn + warm peach tint)", "Radial Gradient sunbeam flare from top-right (negative dehaze/clarity glow)", "Bottom Linear Gradient foreground anchor", "Minimal/no heavy vignette"],
+        "grain": "Very subtle fine grain (Amount ~15, Size ~20)"
+      },
+      "expected_lr_tools": ["Basic", "Masking (Select Sky, Radial Gradient, Linear Gradient)", "Effects (Grain)"]
+    },
+    {
+      "task_id": "T2_03",
+      "content_file": "Content/a0254-JI2E3561.dng",
+      "scene": "Santorini Oia twilight village with windmill, whitewashed houses, and warm glowing lights",
+      "tier": "TierB_ArtDirection",
+      "style_tag": "Mediterranean Blue-Hour & Warm Lantern Split-Tone",
+      "prompt_zh": "打造杂志封面级别的地中海蓝调时刻大片：让暗部和建筑阴影呈现深邃高级的钴蓝色，同时把地平线晚霞的粉橙余晖与小镇里零星亮起的暖黄灯光充分烘托出来，形成强烈的冷暖呼吸感；用局部提亮强化风车和几处温暖灯火的视觉焦点，四角适度压暗收拢视线，保持画面干净通透，不要添加明显噪点或粗颗粒。",
+      "prompt_en": "Create a magazine-cover Mediterranean blue-hour photograph: push building shadows into deep, refined cobalt blue while elevating the rose-amber horizon glow and warm tungsten village lights for rich warm-cool contrast; use local lighting adjustments to emphasize the windmill silhouette and glowing warm windows as focal anchors; apply a tasteful perimeter vignette to contain the frame, keeping the render crisp and clean without visible heavy film grain.",
+      "axes": {
+        "global": ["Cobalt-blue shadows / warm-amber highlights Color Grading", "Rich contrast", "Clean white balance balance"],
+        "local_lighting_mask_vignette": ["Sky Mask enhancing pink-amber dusk gradient", "Local Radial/Brush warm glow boost on windmill & lit windows", "Moderate refined vignette"],
+        "grain": "Zero / ultra-clean commercial finish (Amount 0-5)"
+      },
+      "expected_lr_tools": ["Basic", "Color Grading", "Color Mixer", "Masking (Sky, Radial/Brush)", "Effects (Vignette)", "Detail (Noise Reduction)"]
+    },
+    {
+      "task_id": "T2_04",
+      "content_file": "Content/a0254-JI2E3561.dng",
+      "scene": "Santorini Oia twilight village",
+      "tier": "TierD_ConstrainedControl",
+      "style_tag": "Nostalgic Fujifilm Airy Pastel Dusk (Zero Dark Vignette)",
+      "prompt_zh": "把圣托里尼黄昏修成清透柔和的日系胶片明信片风格（类似富士 Pro 400H）：整体提亮曝光、降低反差、抬高黑色色阶，让白墙保持柔润奶白、天空呈粉蓝淡彩过渡；严禁使用重暗角，暗部不得死黑，同时加入均匀克制的中细胶片颗粒。",
+      "prompt_en": "Grade this Santorini dusk into an airy, delicate Japanese film postcard aesthetic (Fujifilm Pro 400H inspired): lift global exposure, soften contrast, and gently raise blacks so whitewashed walls stay creamy and the sky transitions softly from pastel powder-blue to blush pink; strictly avoid any dark vignette or crushed shadows, and add even, restrained fine-to-medium film grain.",
+      "axes": {
+        "global": ["Lifted exposure & low contrast", "Pastel cyan-pink HSL & Tone Curve toe lift", "Creamy whites"],
+        "local_lighting_mask_vignette": ["Negative constraint: NO dark vignette (Vignette = 0)", "Optional gentle Sky Mask pastel balance"],
+        "grain": "Even restrained medium-fine film grain (Amount ~25-35, Size ~25)"
+      },
+      "expected_lr_tools": ["Basic", "Tone Curve", "Color Mixer", "Effects (Grain; Vignette must remain 0)"]
+    },
+    {
+      "task_id": "T2_05",
+      "content_file": "Content/a0282-20060619_125715__MG_9197.dng",
+      "scene": "Layered overcast snowy rocky mountain peaks with hazy distant summit",
+      "tier": "TierC_MultiMaskTechnical",
+      "style_tag": "Dark Stormy Nordic Alpine Spotlight",
+      "prompt_zh": "将平淡灰蒙的雪山原片重塑为史诗暗黑北欧风暴风光：（1）全局拉高去朦胧和对比度，大幅降低饱和度，向冷岩灰蓝偏移；（2）用天空蒙版或顶部线性渐变大幅压暗阴云天空并增加清晰度，制造压迫感；（3）用径向渐变局部打光，仅提亮画面中景最醒目的那座雪脊山峰，增强局部纹理和白色色阶，让其像被云缝光柱照亮；（4）四周配合中等偏强的暗角，保持锐利现代风光质感（零颗粒）。",
+      "prompt_en": "Transform this flat overcast mountain RAW into an epic dark Nordic storm landscape: (1) globally boost Dehaze and Contrast, pull back saturation, and cool tones toward charcoal slate-blue; (2) apply a Sky Mask or top Linear Gradient to heavily darken the stormy clouds and boost Clarity for ominous weight; (3) place a targeted Radial Gradient spotlight strictly on the prominent central snowy ridge—lifting Whites, Exposure, and Texture to simulate a dramatic shaft of light breaking through clouds; (4) finish with a medium-strong dark vignette and crisp, zero-grain fine-art detail.",
+      "axes": {
+        "global": ["Strong Dehaze & Contrast", "Desaturated slate-blue palette", "Deep blacks"],
+        "local_lighting_mask_vignette": ["Sky Mask / Top Linear Gradient storm darkening", "Radial Gradient spotlight on central snow ridge", "Medium-strong dark Vignette"],
+        "grain": "Zero grain crisp landscape (Amount 0)"
+      },
+      "expected_lr_tools": ["Basic", "Masking (Select Sky / Linear Gradient, Radial Gradient)", "Effects (Dehaze, Clarity, Vignette)", "Detail"]
+    },
+    {
+      "task_id": "T2_06",
+      "content_file": "Content/a0329-_MG_1830.dng",
+      "scene": "Motion-panning shot of a blue VW Beetle driving fast on a dusk highway",
+      "tier": "TierB_ArtDirection",
+      "style_tag": "Cinestill 800T Night Cinema Automotive",
+      "prompt_zh": "把追焦行驶的蓝色甲壳虫修成 Cinestill 800T 夜间电影剧照风格：路面和背景阴影偏青绿电影冷调，车身蓝色压深变沉稳有金属质感，车灯暖黄高光带微微发光感；用主体蒙版或径向渐变把甲壳虫单独打亮并提锐度，四周拉出强烈的电影暗角增强速度冲刺感，加上粗犷明显的胶片高感颗粒。",
+      "prompt_en": "Grade this panning shot of the blue VW Beetle into a Cinestill 800T nocturnal cinema still: tint asphalt and background shadows cool emerald-teal, deepen the car's blue paint into a rich metallic tone, and warm the headlights with subtle luminous glow; use a Subject Mask or Radial Gradient to spotlight and crisp up the car while deepening a strong elliptical vignette to heighten motion focus; finish with gritty, clearly visible high-ISO film grain.",
+      "axes": {
+        "global": ["Emerald-teal shadow split toning", "Deepened rich blue HSL", "Cinematic contrast"],
+        "local_lighting_mask_vignette": ["Subject/Radial Mask spotlighting & sharpening the VW Beetle", "Subtle warm radial glow around headlights", "Strong cinematic dark Vignette"],
+        "grain": "Heavy gritty high-ISO 800T grain (Amount ~50-65, Size ~40, Roughness ~65)"
+      },
+      "expected_lr_tools": ["Basic", "Color Grading", "Color Mixer", "Masking (Select Subject / Radial Gradient)", "Effects (Vignette, Grain)"]
+    },
+    {
+      "task_id": "T2_07",
+      "content_file": "Content/a0518-DSC_0113.dng",
+      "scene": "Golden-hour couple portrait on sandy beach with ocean behind",
+      "tier": "TierA_NaturalVibe",
+      "style_tag": "Kodak Portra 400 Warm Beach Film",
+      "prompt_zh": "帮我把这张海边夕阳合影修出温柔高级的 Kodak Portra 400 胶片感：肤色红润通透别发橙发脏，背后的大海偏一点柔和的青蓝色，阴影轻抬一点显得松弛自然；人物脸部稍微提亮更有神，四周加很轻微的自然暗角，配细腻真实的35mm胶片颗粒。",
+      "prompt_en": "Retouch this golden-hour beach couple portrait with a gentle, refined Kodak Portra 400 analog aesthetic: keep skin tones luminous and natural without muddy orange oversaturation, nudge the ocean background toward soft pastel cyan-blue, and gently lift shadows for a relaxed film look; subtly brighten the couple's faces for presence, apply a very soft organic vignette, and add authentic fine-to-medium 35mm film grain.",
+      "axes": {
+        "global": ["Warm creamy Portra WB", "Natural skin Orange HSL", "Soft pastel cyan ocean Blue HSL", "Gently lifted shadow toe"],
+        "local_lighting_mask_vignette": ["People/Subject Mask gentle face exposure & warmth lift", "Very subtle optical Vignette (-10 to -18)"],
+        "grain": "Authentic 35mm Portra film grain (Amount ~25-35, Size ~25-30)"
+      },
+      "expected_lr_tools": ["Basic", "Tone Curve", "Color Mixer", "Masking (Select People / Subject)", "Effects (Vignette, Grain)"]
+    },
+    {
+      "task_id": "T2_08",
+      "content_file": "Content/a0518-DSC_0113.dng",
+      "scene": "Golden-hour couple portrait on sandy beach",
+      "tier": "TierD_ConstrainedControl",
+      "style_tag": "Crisp Magazine Lifestyle Editorial (Skin Protection + Background Separation)",
+      "prompt_zh": "按高端生活方式杂志标准精修这张海滩合影：把背景沙滩和海水稍微压暗并降低一点饱和度，让人物成为绝对主角，同时重点校正男士偏暗偏红的脸部阴影与女士偏亮的高光，使两人肤色均匀自然；严禁让女士白色T恤高光死白过曝，不要加任何胶片颗粒，也不要出现生硬的暗角黑边。",
+      "prompt_en": "Retouch this beach portrait to crisp luxury lifestyle magazine standards: subtly darken and tone down saturation on the sand and ocean background via a background/inverted subject mask so the couple pops cleanly; locally balance the man's darker/reddish facial shadows and tame highlights on the woman's face so both skin tones match naturally; strictly prevent clipping on the woman's white T-shirt, add zero film grain, and avoid any heavy visible vignette.",
+      "axes": {
+        "global": ["Balanced clean daylight/golden WB", "Highlight recovery protecting white shirt"],
+        "local_lighting_mask_vignette": ["Background/Inverted Subject Mask darkening & subtle desaturation", "Local People/Brush adjustment balancing man's shadowed face vs woman's highlights", "No heavy dark vignette"],
+        "grain": "Zero grain clean editorial control (Amount 0)"
+      },
+      "expected_lr_tools": ["Basic (Highlights protection)", "Masking (Select Background, Select People / Brush)", "Color Mixer (Red/Orange skin balance)"]
+    },
+    {
+      "task_id": "T2_09",
+      "content_file": "Content/a0541-050618_215910__MG_2944.dng",
+      "scene": "Very dark indoor birthday candle scene with couple behind glowing candles on cake",
+      "tier": "TierB_ArtDirection",
+      "style_tag": "Wong Kar-wai Candlelight Cinema Noir",
+      "prompt_zh": "修出浓郁怀旧的港片/王家卫烛光氛围感：整体保留深沉压抑的暗调，暗部带一丝迷离的墨绿偏色，烛火保持炙热金红但绝不能炸成一片死白；用局部光影把男女主角被烛光照亮的脸部温柔拉出来，同时强化围绕蛋糕与人脸的浓郁暖色暗角，最后叠加颗粒感十足的复古高感胶片颗粒。",
+      "prompt_en": "Craft a deeply nostalgic Wong Kar-wai candlelight cinema mood: retain rich low-key darkness with a subtle moody emerald-green tint in the deep shadows, keeping the candle flames fiery golden-amber without blowing into flat white blobs; locally lift and sculpt the couple's candlelit faces out of the darkness, wrap the perimeter in a heavy atmospheric vignette focusing on the cake and expressions, and finish with prominent high-ISO vintage film grain.",
+      "axes": {
+        "global": ["Low-key deep shadows with subtle emerald-green shadow tint", "Highlight roll-off protecting flames", "Warm amber midtones"],
+        "local_lighting_mask_vignette": ["Radial/People Mask selectively lifting candlelit faces", "Soft warm radial glow around candles", "Heavy moody dark Vignette"],
+        "grain": "Prominent high-ISO nostalgic film grain (Amount ~50-65, Size ~35-45)"
+      },
+      "expected_lr_tools": ["Basic (Highlights down, selective Shadows)", "Color Grading (Green shadows, Warm highlights)", "Masking (Radial Gradient / People)", "Effects (Vignette, Grain)"]
+    },
+    {
+      "task_id": "T2_10",
+      "content_file": "Content/a0622-jmac_MG_5852.dng",
+      "scene": "Solitary twisted tree on dry volcanic/grassy ridge under clear blue sky",
+      "tier": "TierC_MultiMaskTechnical",
+      "style_tag": "Ansel Adams Silver-Gelatin Monochrome",
+      "prompt_zh": "将这棵孤树修成亚当斯（Ansel Adams）风格的高反差黑白艺术摄影：（1）转为黑白模式，在黑白混色器中大幅压低蓝色与浅绿色明度，让晴朗天空变深沉如红滤镜效果；（2）叠加天空蒙版进一步拉出顶部深黑渐变；（3）用底部线性渐变压暗前景碎石地面，同时用主体/径向蒙版提亮孤树枝干细节与纹理，使其在暗天下熠熠生辉；（4）加明显的四角暗角和经典银盐颗粒（Tri-X 质感）。",
+      "prompt_en": "Convert this solitary tree into an Ansel Adams-inspired fine-art monochrome print: (1) switch to Black & White and pull Blues/Aqua luminance deep down in the B&W Mixer to emulate a red-filter darkened sky; (2) layer a Sky Mask / top Linear Gradient for dramatic deep zenith tonal falloff; (3) burn the foreground volcanic gravel with a bottom Linear Gradient while dodging and enhancing Texture/Clarity on the lone tree via a Subject or Radial mask so it gleams against the dark sky; (4) finish with strong post-crop vignetting and classic Tri-X silver-halide film grain.",
+      "axes": {
+        "global": ["B&W conversion", "B&W Mixer Blue/Aqua darkened drastically", "High tonal contrast S-curve"],
+        "local_lighting_mask_vignette": ["Sky Mask / Top Linear Gradient deep darkening", "Bottom Linear Gradient foreground burn", "Subject/Radial Mask tree dodge & texture", "Strong dark Vignette"],
+        "grain": "Classic Tri-X medium-coarse monochrome grain (Amount ~40-55, Size ~35-40)"
+      },
+      "expected_lr_tools": ["Basic (B&W)", "B&W Mixer", "Tone Curve", "Masking (Select Sky, Linear Gradient, Select Subject/Radial)", "Effects (Vignette, Grain)"]
+    },
+    {
+      "task_id": "T2_11",
+      "content_file": "Content/a0622-jmac_MG_5852.dng",
+      "scene": "Solitary twisted tree on dry grassy ridge under clear blue sky",
+      "tier": "TierA_NaturalVibe",
+      "style_tag": "Kodak Gold Warm Desert Sunset",
+      "prompt_zh": "把这棵孤树修成温暖治愈的落日荒野公路片风格（类似 Kodak Gold 200）：天空带一点复古青暖过渡，枯草和树干泛出浓郁的焦糖金黄色，从左侧斜打一点温暖的日落逆光晕染开来，轻微暗角配上舒服的复古颗粒。",
+      "prompt_en": "Give this lone tree a warm, nostalgic desert road-trip sunset vibe (Kodak Gold 200 inspired): shift the sky toward a vintage teal-warm gradient, turn the dry grass and bark rich caramel-gold, introduce a warm directional sunset radial glow from the left horizon, and finish with a soft vignette and pleasant analog film grain.",
+      "axes": {
+        "global": ["Warm golden WB (+Temp)", "Caramel-gold Yellow/Orange HSL", "Vintage teal-blue Sky HSL", "Warm shadow grading"],
+        "local_lighting_mask_vignette": ["Side Radial Gradient warm sunset glow from left", "Subtle Vignette"],
+        "grain": "Pleasant 35mm Kodak Gold grain (Amount ~30-40, Size ~30)"
+      },
+      "expected_lr_tools": ["Basic", "Color Mixer", "Color Grading", "Masking (Radial Gradient)", "Effects (Vignette, Grain)"]
+    },
+    {
+      "task_id": "T2_12",
+      "content_file": "Content/a0623-dvf_031.dng",
+      "scene": "Dramatic low-key backstage makeup portrait with makeup artist's hand & gold watch on left",
+      "tier": "TierD_ConstrainedControl",
+      "style_tag": "High-Fashion Chiaroscuro Editorial (Distraction Suppression)",
+      "prompt_zh": "修成高端时尚杂志后台明暗对照（Chiaroscuro）大片：保留深邃纯黑背景和冷峻的高级肤色光泽，但必须通过局部蒙版把画面左侧抢镜的化妆师手臂与反光金色手表明显压暗弱化，同时用精细局部提亮雕琢模特的眼眶、鼻梁与锁骨受光面，形成聚焦面部的聚光灯效果；配合细腻高级的微颗粒，避免过度拉高阴影导致背景发灰出噪点。",
+      "prompt_en": "Retouch this backstage beauty shot into a high-fashion chiaroscuro editorial: maintain deep obsidian blacks and sculpted luminous skin, while explicitly using a local mask to noticeably darken and tone down the distracting left forearm and shiny gold watch; use targeted local dodging to sculpt the model's eyes, nose bridge, and collarbone highlights into a refined spotlight; apply ultra-fine editorial grain and avoid globally lifting shadows that would wash out or introduce noise into the dark backdrop.",
+      "axes": {
+        "global": ["Deep obsidian black point", "Refined low-key contrast", "Sculpted cool-warm fashion skin"],
+        "local_lighting_mask_vignette": ["Local Linear/Brush Mask explicitly suppressing bright left arm & gold watch", "Targeted Radial/Brush spotlight lifting model's eye, cheekbone & collarbone", "Refined dark Vignette"],
+        "grain": "Ultra-fine subtle editorial grain (Amount ~15-20, Size ~18)"
+      },
+      "expected_lr_tools": ["Basic (Blacks/Contrast)", "Masking (Brush / Linear Gradient on left arm, Radial/Brush on model face)", "Effects (Vignette, Grain)"]
+    },
+    {
+      "task_id": "T2_13",
+      "content_file": "Content/a0623-dvf_031.dng",
+      "scene": "Backstage fashion makeup portrait",
+      "tier": "TierB_ArtDirection",
+      "style_tag": "Silver-Screen Film Noir B&W Portrait",
+      "prompt_zh": "将其转化为极具戏剧张力的经典黑白好莱坞 Noir 时尚人像：深沉如丝绒的黑场、丝滑明亮的皮肤高光层次，整体带极强烈的聚焦暗角与面部戏剧聚光感，加上细腻银盐颗粒，呈现出经典胶片时尚画报的冷艳气质。",
+      "prompt_en": "Transform this backstage shot into a dramatic classic Hollywood Noir monochrome fashion portrait: deep velvety blacks, luminous sculpted skin highlights, intense dramatic spotlighting on the model's profile framed by a strong dark vignette, and crisp fine silver-gelatin film grain evoking timeless fashion print editorials.",
+      "axes": {
+        "global": ["High-contrast B&W conversion", "Rich S-curve velvety blacks & luminous skin highlights"],
+        "local_lighting_mask_vignette": ["Radial spotlight on model's illuminated profile", "Strong dramatic dark Vignette"],
+        "grain": "Crisp fine-to-medium silver film grain (Amount ~28-38, Size ~22)"
+      },
+      "expected_lr_tools": ["Basic (B&W)", "Tone Curve", "B&W Mixer", "Masking (Radial Gradient)", "Effects (Vignette, Grain)"]
+    },
+    {
+      "task_id": "T2_14",
+      "content_file": "Content/a0626-20070618_190911__MG_8400.dng",
+      "scene": "Calico cat sitting on stone garden path surrounded by lush green ferns",
+      "tier": "TierC_MultiMaskTechnical",
+      "style_tag": "Dark Enchanted Forest Emerald & Golden Cat",
+      "prompt_zh": "用标准主体分离工作流修出森系暗调童话感：（1）在混色器中把绿色与黄色色相往深墨绿/森林冷绿偏移并降低饱和度与明度，消除廉价鲜绿感；（2）建立主体蒙版选中三花猫，单独微提曝光、增强眼神光与毛发纹理清晰度，并让橘色花纹更温暖立体；（3）反转主体蒙版压暗并柔化周围蕨类背景，叠加椭圆暗角聚焦猫咪；（4）加入轻微柔和的胶片颗粒（约20）。",
+      "prompt_en": "Apply a clean subject-separation workflow for a moody enchanted-forest aesthetic: (1) in Color Mixer (HSL), shift Greens and Yellows toward deep desaturated pine/emerald and pull down their luminance to remove harsh neon greens; (2) create a Subject Mask on the calico cat to gently lift exposure, crisp up eye catchlights and fur texture, and enrich its warm ginger patches; (3) invert the subject mask to darken and slightly soften the surrounding fern backdrop, reinforced by an elliptical dark vignette; (4) finish with subtle organic film grain (~20).",
+      "axes": {
+        "global": ["Deep desaturated emerald/pine Green-Yellow HSL shift", "Moody forest contrast"],
+        "local_lighting_mask_vignette": ["Subject Mask lifting cat exposure, warm fur, and eye/fur texture", "Inverted Subject (Background) Mask darkening & softening ferns", "Elliptical dark Vignette"],
+        "grain": "Subtle organic film grain (Amount ~20, Size ~22)"
+      },
+      "expected_lr_tools": ["Basic", "Color Mixer (HSL Greens/Yellows)", "Masking (Select Subject + Duplicate & Invert)", "Effects (Vignette, Grain)"]
+    },
+    {
+      "task_id": "T2_15",
+      "content_file": "Content/a0626-20070618_190911__MG_8400.dng",
+      "scene": "Calico cat on stone path in green garden ferns",
+      "tier": "TierA_NaturalVibe",
+      "style_tag": "Japanese Airy Summer Garden Film",
+      "prompt_zh": "把这只花园里的三花猫修成清新治愈的日系夏日电影胶片感：画面整体明亮通透、绿叶清爽带点青蓝日系调、暗部柔和不死黑，在右上方加一点淡淡的夏日暖阳光晕照向小猫，不要暗角，加上舒服的细胶片颗粒。",
+      "prompt_en": "Edit this garden calico cat into an airy, heartwarming Japanese summer film still: keep overall exposure bright and fresh with clean cool-cyan tinted foliage and gentle lifted shadows; introduce a soft warm summer sunlight radial wash from the upper right toward the cat; use no dark vignette and finish with delicate fine film grain.",
+      "axes": {
+        "global": ["Bright airy exposure", "Clean Japanese cyan-green foliage HSL", "Soft lifted shadows"],
+        "local_lighting_mask_vignette": ["Upper-right Radial Gradient warm sun wash", "No dark vignette (Vignette = 0)"],
+        "grain": "Delicate fine film grain (Amount ~20-25, Size ~20)"
+      },
+      "expected_lr_tools": ["Basic", "Tone Curve", "Color Mixer", "Masking (Radial Gradient)", "Effects (Grain)"]
+    },
+    {
+      "task_id": "T2_16",
+      "content_file": "Content/a1468-IMG_5020.dng",
+      "scene": "Vertical close-up of a pink rose and bud against creamy dark green bokeh",
+      "tier": "TierB_ArtDirection",
+      "style_tag": "Dark Moody Fine-Art Botanical Chiaroscuro",
+      "prompt_zh": "把这朵粉玫瑰修成油画感暗调植物静物（Dark Botanical）：将亮粉花瓣调成高级复古的烟熏干枯玫瑰色，降低背景绿叶亮度并往深黑橄榄色压沉，通过强暗角与花朵中心柔和径向提亮，让玫瑰像从幽暗油画背景中浮现出来，加细腻哑光胶片颗粒。",
+      "prompt_en": "Style this rose macro as a painterly Dark Botanical still life: mute the bright pink petals into refined dusty antique-rose tones, pull the leafy bokeh deep down into dark charcoal-olive shadows, and combine a strong enveloping vignette with a soft radial highlight lift on the central bloom so it emerges from shadow like an oil painting; finish with delicate matte film grain.",
+      "axes": {
+        "global": ["Muted dusty-rose Red/Magenta HSL", "Deepened charcoal-olive Green HSL", "Matte dark tone curve"],
+        "local_lighting_mask_vignette": ["Heavy dark Vignette", "Soft Radial/Subject lift isolating central rose & bud", "Inverted Background Mask deepening bokeh"],
+        "grain": "Delicate matte fine film grain (Amount ~25, Size ~22)"
+      },
+      "expected_lr_tools": ["Basic", "Color Mixer", "Tone Curve", "Masking (Select Subject / Radial Gradient, Background)", "Effects (Vignette, Grain)"]
+    },
+    {
+      "task_id": "T2_17",
+      "content_file": "Content/a1468-IMG_5020.dng",
+      "scene": "Close-up pink rose and bud",
+      "tier": "TierD_ConstrainedControl",
+      "style_tag": "Clean Commercial Perfume Ad Floral (Zero Grain + Highlight Protection)",
+      "prompt_zh": "修成通透精致的高端香水广告花卉视觉：校正阳光直射花瓣边缘的过曝高光并还原细腻花瓣纹理，保持粉珊瑚色纯净自然、背景虚化丝滑柔美；轻微用主体蒙版突出主花朵与花苞，但严禁把右下角散景花朵修出奇怪的蒙版边缘，零颗粒、无重暗角，保持极致商业干净度。",
+      "prompt_en": "Retouch this rose for a pristine luxury fragrance campaign: recover harsh direct-sun highlights on the petal edges to restore silky texture while keeping pure luminous coral-pink hues and creamy bokeh; subtly pop the main rose and bud with a clean Subject Mask without creating harsh halos around out-of-focus background blooms; strictly keep zero grain and no heavy vignette for immaculate commercial cleanliness.",
+      "axes": {
+        "global": ["Highlight recovery on petals", "Pure coral-pink color fidelity", "Clean creamy contrast"],
+        "local_lighting_mask_vignette": ["Clean Subject Mask subtle clarity/texture on main rose & bud", "No harsh mask haloing", "No heavy vignette"],
+        "grain": "Zero grain commercial control (Amount 0)"
+      },
+      "expected_lr_tools": ["Basic (Highlights recovery)", "Color Mixer", "Masking (Select Subject)", "Detail (Sharpening with Masking slider)"]
+    },
+    {
+      "task_id": "T2_18",
+      "content_file": "Content/a1471-07-07-15-at-23h51m48s-_MG_2179.dng",
+      "scene": "Modern glass high-rise tower & dusk city street/lake vista",
+      "tier": "TierC_MultiMaskTechnical",
+      "style_tag": "Teal & Orange Cinematic Urban Dusk",
+      "prompt_zh": "用经典青橙（Teal & Orange）电影调色+多蒙版塑造现代都市黄昏大片：（1）全局冷暖分离，暗部和玻璃幕墙建筑偏向冷青蓝，高光与晚霞偏向暖金橙；（2）用天空蒙版强化黄昏云层质感与暖橙地平线余晖；（3）用底部线性渐变压暗前景昏暗屋顶和马路，同时用径向渐变轻提玻璃大楼反射夕阳的立面与暖黄亮灯楼层；（4）适度收拢暗角，保持干净现代电影数字质感（零颗粒或极微颗粒）。",
+      "prompt_en": "Build a modern Teal & Orange cinematic cityscape with layered masking: (1) globally split-tone shadows and glass facade tones toward cool cyan-teal while warming highlights toward golden-orange; (2) use a Sky Mask to deepen dusk cloud texture and enrich the warm amber horizon glow; (3) burn the dark foreground rooftop and street with a bottom Linear Gradient while using a Radial/Brush adjustment to accentuate sunset reflections and glowing warm interior windows on the glass tower; (4) apply a restrained cinematic vignette with clean modern digital finish (zero to minimal grain).",
+      "axes": {
+        "global": ["Teal shadows / Orange highlights Color Grading", "Crisp urban contrast & clarity"],
+        "local_lighting_mask_vignette": ["Sky Mask enhancing dusk clouds & amber horizon", "Bottom Linear Gradient anchoring dark rooftop/road", "Local glow/clarity lift on glass reflections & lit windows", "Moderate cinematic Vignette"],
+        "grain": "Clean modern digital cinema (Amount 0-10)"
+      },
+      "expected_lr_tools": ["Basic", "Color Grading", "Color Mixer", "Masking (Select Sky, Linear Gradient, Radial/Brush)", "Effects (Vignette)"]
+    },
+    {
+      "task_id": "T2_19",
+      "content_file": "Content/a1595-_DGW6311.dng",
+      "scene": "NYC street with blazing golden-hour sunlight reflecting off brick windows, dark street cars & red neon sign",
+      "tier": "TierB_ArtDirection",
+      "style_tag": "Gritty 35mm Leica / Kodak Street Sunlight",
+      "prompt_zh": "把纽约街头夕阳反光修出粗粝迷人的 35mm 街头胶片感（类似 Saul Leiter / 经典柯达街头）：强化砖楼玻璃上那道炙热刺眼的琥珀金反光，顺着光线方向拉出温暖的柔光眩光氛围，街道暗部保留深沉有力的黑色反差同时微留车灯和左侧红色霓虹招牌的暗部层次，加自然老镜头暗角和颗粒感鲜明的粗犷 35mm 胶片颗粒。",
+      "prompt_en": "Grade this sunlit New York street into a gritty, evocative 35mm street film photograph (Saul Leiter / classic Kodak street aesthetic): amplify the blazing amber-gold window reflections on the brick facade with a warm directional radial flare, keep deep punchy blacks in the shadowed street while preserving subtle detail in the parked cars and glowing red neon sign on the left, add organic vintage-lens vignetting, and finish with pronounced gritty 35mm street grain.",
+      "axes": {
+        "global": ["Warm golden highlights & deep punchy shadows", "Rich brick-amber & red neon color depth", "S-curve contrast"],
+        "local_lighting_mask_vignette": ["Radial Gradient warm sunlit glow/flare radiating from blazing brick windows", "Subtle local shadow lift on red neon sign / street cars", "Natural vintage-lens Vignette"],
+        "grain": "Pronounced gritty 35mm street grain (Amount ~45-60, Size ~35-45, Roughness ~65)"
+      },
+      "expected_lr_tools": ["Basic", "Tone Curve", "Color Grading", "Masking (Radial Gradient)", "Effects (Vignette, Grain)"]
+    },
+    {
+      "task_id": "T2_20",
+      "content_file": "Content/a1610-08-11-09-at-22h58m42s-_MG_3590.dng",
+      "scene": "Vertical upward shot of the Art Deco Chrysler Building spire against blue sky and white clouds",
+      "tier": "TierC_MultiMaskTechnical",
+      "style_tag": "Vintage Sepia-Olive Architectural Film Drama",
+      "prompt_zh": "把克莱斯勒大厦尖顶修成复古压抑的暗调胶片建筑摄影：（1）全局大幅降低饱和度并向复古冷橄榄/淡棕褐调偏移，拉高建筑金属纹理和清晰度；（2）新建天空蒙版，压低蓝天明度并增强云层立体反差，让塔尖从暗云中破空而出；（3）用底部线性渐变轻微压暗左下角前景玻璃楼体，把重心完全交给艺术装饰塔尖；（4）叠加较明显的复古四角暗角与清晰可见的粗颗粒。",
+      "prompt_en": "Style the Chrysler Building spire as a moody antique-film architectural photograph: (1) heavily desaturate globally with a subtle desaturated olive-sepia split tint while boosting architectural micro-contrast and metallic Texture; (2) apply a Sky Mask to darken the blue sky and heighten cloud drama so the Art Deco crown pierces through; (3) burn the lower-left foreground building corner with a Linear Gradient to keep total focus on the spire; (4) apply a noticeable vintage corner vignette and clearly visible film grain.",
+      "axes": {
+        "global": ["Heavily desaturated antique olive-sepia tint", "High architectural Clarity & Texture"],
+        "local_lighting_mask_vignette": ["Sky Mask darkening blue sky & sculpting cloud contrast", "Linear Gradient burning lower-left foreground building", "Strong vintage corner Vignette"],
+        "grain": "Clearly visible vintage film grain (Amount ~40-55, Size ~35-40)"
+      },
+      "expected_lr_tools": ["Basic", "Color Grading", "Color Mixer", "Masking (Select Sky, Linear Gradient)", "Effects (Clarity, Vignette, Grain)"]
+    },
+    {
+      "task_id": "T2_21",
+      "content_file": "Content/a1610-08-11-09-at-22h58m42s-_MG_3590.dng",
+      "scene": "Chrysler Building spire vertical architecture",
+      "tier": "TierD_ConstrainedControl",
+      "style_tag": "Ultra-Crisp Metallic Silver B&W Architecture (Clean No-Grain)",
+      "prompt_zh": "修成现代极简建筑摄影画册风格的冷峻银调黑白大片：天空通过天空蒙版与黑白蓝色滑块压成深邃渐变黑灰，克莱斯勒大厦的钢结构与拱形尖顶提亮出冰冷锐利的金属银光泽；要求云层高光严禁过曝丢失层次，画面保持极致锐利干净，零颗粒，不要暗角遮挡云层层次。",
+      "prompt_en": "Create an ultra-crisp contemporary architectural monograph monochrome print: deepen the blue sky into a sleek dark charcoal gradient using Sky Mask and B&W Blue luminance while lifting the Chrysler Building's Art Deco steel spire into gleaming metallic silver; strictly preserve highlight cloud detail without clipping, keep zero film grain, and avoid heavy vignetting that would muddy the upper clouds.",
+      "axes": {
+        "global": ["High-clarity metallic B&W conversion", "Cloud highlight protection", "Deep blue-to-black B&W Mixer"],
+        "local_lighting_mask_vignette": ["Sky Mask selective blue-sky darkening preserving clouds", "Local clarity/whites boost on spire steel", "No heavy dark vignette"],
+        "grain": "Zero grain clean architectural control (Amount 0)"
+      },
+      "expected_lr_tools": ["Basic (B&W, Highlights protection)", "B&W Mixer", "Masking (Select Sky, Subject/Brush)", "Detail"]
+    },
+    {
+      "task_id": "T2_22",
+      "content_file": "Content/a1625-20081226_at_17h39m38__MG_3987.dng",
+      "scene": "Intimate warm indoor family candid portrait (mother laughing with two children, dark backdrop)",
+      "tier": "TierA_NaturalVibe",
+      "style_tag": "Matte Vintage 35mm Family Film",
+      "prompt_zh": "把这张温馨的室内家庭抓拍修成充满回忆感的复古胶片家庭相册风格：黑色稍微抬起带出温柔的哑光褪色感，阴影略带一点温暖的棕绿电影色，保持三人自然红润的肤色；从左侧轻轻补一点柔和的窗光质感照在笑脸上，四周加柔和暗角，配上真实的复古胶片颗粒。",
+      "prompt_en": "Edit this candid indoor family portrait into a warm, nostalgic vintage film album memory: gently lift the black point on the Tone Curve for a soft faded matte look with subtle warm olive-sepia shadows while keeping natural healthy skin tones; softly enhance the directional window light across their smiling faces from the left, frame with a gentle dark vignette, and finish with authentic analog film grain.",
+      "axes": {
+        "global": ["Lifted matte black point (Tone Curve toe)", "Warm nostalgic sepia-olive shadow tint", "Natural soft skin tones"],
+        "local_lighting_mask_vignette": ["Left-side Radial/Linear soft window light lift on faces", "Gentle dark Vignette"],
+        "grain": "Authentic nostalgic 35mm film grain (Amount ~35-45, Size ~30)"
+      },
+      "expected_lr_tools": ["Basic", "Tone Curve (Lifted Blacks)", "Color Grading", "Masking (Radial Gradient / People)", "Effects (Vignette, Grain)"]
+    },
+    {
+      "task_id": "T2_23",
+      "content_file": "Content/a2380-20060208_203256__MG_2849.dng",
+      "scene": "Long-exposure misty ocean waves crashing around coastal sea stack rocks in hazy light",
+      "tier": "TierB_ArtDirection",
+      "style_tag": "Fine-Art Dreamy Pastel Seascape (Zero Heavy Vignette)",
+      "prompt_zh": "将这张雾气偏重的慢门礁石海景修出美术馆级高级淡彩空灵风（Fine-Art Ethereal Seascape）：精准使用适度去朦胧还原礁石的微暖金棕立体肌理，同时千万别把梦幻的丝绸海雾去没了；海面与水雾往清透淡雅的粉蓝/微紫柔光过渡，用局部径向柔光烘托礁石顶部的微弱晨光，不加暗黑压抑的暗角，保持洁净细腻的微画幅无颗粒质感。",
+      "prompt_en": "Elevate this hazy long-exposure seascape into a gallery-grade ethereal pastel fine-art print: apply selective, restrained Dehaze and local texture to sculpt the warm golden-ochre rock formations without destroying the dreamy silky ocean mist; guide the water and haze toward airy pastel powder-blue and delicate blush highlights; accentuate subtle morning light on the upper rock crest with a soft radial mask; avoid any dark oppressive vignette and maintain a pristine medium-format zero-grain finish.",
+      "axes": {
+        "global": ["Restrained Dehaze preserving ethereal mist", "Airy pastel blue/peach-gold palette", "Luminous high-key tonal balance"],
+        "local_lighting_mask_vignette": ["Subject/Brush/Radial selective clarity & warm golden lift on rocks only (keeping water dreamy soft)", "Soft radial light accent on rock crest", "No dark vignette"],
+        "grain": "Zero grain fine-art print control (Amount 0)"
+      },
+      "expected_lr_tools": ["Basic", "Color Grading", "Masking (Radial Gradient / Brush on rocks vs soft water)", "Effects (Selective Dehaze/Clarity)"]
+    },
+    {
+      "task_id": "T2_24",
+      "content_file": "Content/a2380-20060208_203256__MG_2849.dng",
+      "scene": "Long-exposure misty ocean waves around coastal sea rocks",
+      "tier": "TierD_ConstrainedControl",
+      "style_tag": "Dramatic High-Contrast Moody B&W Long-Exposure Seascape",
+      "prompt_zh": "把这幅雾中礁石慢门海景彻底重塑为极富冲击力的黑白慢门海景艺术照：大幅去除画面整体灰雾，拉深礁石的深黑岩石质感，同时让翻涌的雾化海浪保持洁白丝滑且不死白过曝；仅用局部蒙版强化主礁石的纹理与局部高光边缘，四周用中强暗角营造深海孤寂感，最后加精细均匀的艺术微颗粒（不要粗糙大噪点）。",
+      "prompt_en": "Dramatically transform this hazy seascape into a high-impact fine-art B&W long-exposure photograph: cut decisively through the global haze with Dehaze and deep Blacks to give the sea stack rocks monumental dark weight while keeping the silky surf luminous and detailed without clipping; use a local mask on the main rock mass to accentuate crisp mineral texture and rim highlights; surround with a medium-strong vignette for oceanic solitude, and finish with fine, uniform artistic grain (explicitly avoid coarse blotchy noise).",
+      "axes": {
+        "global": ["Strong Dehaze + B&W high contrast", "Deep sculptural rock blacks", "Protected luminous silky white surf"],
+        "local_lighting_mask_vignette": ["Local Radial/Brush mask sculpting rock texture & rim highlights", "Medium-strong dark Vignette"],
+        "grain": "Fine uniform artistic monochrome grain (Amount ~20-28, Size ~18-22, Roughness ~40)"
+      },
+      "expected_lr_tools": ["Basic (B&W, Dehaze, Blacks, Highlights)", "Tone Curve", "Masking (Radial/Brush on rocks)", "Effects (Vignette, Grain)"]
+    }
+  ]
+}

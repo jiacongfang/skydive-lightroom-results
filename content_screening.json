@@ -1,0 +1,154 @@
+{
+  "benchmark": "Skydive Lightroom Computer-Use Benchmark",
+  "content_dir": "Content",
+  "total_inspected": 18,
+  "selected_count": 15,
+  "excluded_count": 3,
+  "screening_criteria": [
+    "Clear photographic subject or structured compositional layers suitable for masking & local lighting tests",
+    "High technical headroom (sharp focus, crisp RAW dynamic range, minimal redundancy across genres)",
+    "Balanced category coverage across Landscape/Nature (4), Urban/Architecture/Street (4), Portrait/People (4), and Subject/Botanical/Dynamic (3)"
+  ],
+  "selected": [
+    {
+      "id": "C01",
+      "file": "Content/a0175-KE_-1376.dng",
+      "resolution": "3008x2000",
+      "category": "Landscape/Coastal",
+      "scene": "Coastal harbor village framed by dark foreground trees, misty bay with sailboats, white house and orange poppies",
+      "retouch_value": "Layered foreground/midground/mist depth; ideal for vignette framing, sky/mist dehaze, directional sunbeam"
+    },
+    {
+      "id": "C02",
+      "file": "Content/a0254-JI2E3561.dng",
+      "resolution": "3504x2336",
+      "category": "Urban/Travel Twilight",
+      "scene": "Santorini Oia twilight village with windmill, whitewashed Cycladic houses, dusk sky and warm window lights",
+      "retouch_value": "Rich blue-hour dynamic range; tests warm-cool split toning, sky gradient, local glowing lights"
+    },
+    {
+      "id": "C03",
+      "file": "Content/a0282-20060619_125715__MG_9197.dng",
+      "resolution": "4368x2912",
+      "category": "Landscape/Alpine",
+      "scene": "Layered snowy rocky mountain peaks under flat overcast sky with misty distant peak",
+      "retouch_value": "Crisp 12MP flat overcast RAW; massive headroom for Nordic dehaze, sky storm mask, ridge spotlight"
+    },
+    {
+      "id": "C04",
+      "file": "Content/a0329-_MG_1830.dng",
+      "resolution": "3504x2336",
+      "category": "Dynamic/Automotive",
+      "scene": "Motion-panning shot of a blue VW Beetle driving fast on a dusk highway",
+      "retouch_value": "Distinct moving subject against blurred road; tests Subject/Radial spotlight, headlight glow, Cinestill grain"
+    },
+    {
+      "id": "C05",
+      "file": "Content/a0518-DSC_0113.dng",
+      "resolution": "3008x2000",
+      "category": "Portrait/Outdoor",
+      "scene": "Golden-hour couple portrait on sandy beach with ocean horizon behind",
+      "retouch_value": "Essential outdoor portrait for natural skin tones, People/Background masks, white-shirt highlight protection, Portra film"
+    },
+    {
+      "id": "C06",
+      "file": "Content/a0541-050618_215910__MG_2944.dng",
+      "resolution": "3504x2336",
+      "category": "Portrait/Low-Light",
+      "scene": "Dark indoor birthday candlelight scene with couple behind glowing candles on cake",
+      "retouch_value": "Extreme low-key dynamic range; tests local facial shadow lift, flame highlight roll-off, heavy cinema grain"
+    },
+    {
+      "id": "C07",
+      "file": "Content/a0622-jmac_MG_5852.dng",
+      "resolution": "4368x2912",
+      "category": "Landscape/Minimalist",
+      "scene": "Solitary twisted tree on dry volcanic/grassy ridge under clear blue sky",
+      "retouch_value": "Iconic 12MP minimalist composition; ideal for Ansel Adams B&W sky mask, foreground burn, or warm desert sunset"
+    },
+    {
+      "id": "C08",
+      "file": "Content/a0623-dvf_031.dng",
+      "resolution": "4368x2912",
+      "category": "Portrait/Editorial",
+      "scene": "Dramatic chiaroscuro backstage fashion makeup portrait (artist arm & gold watch on left)",
+      "retouch_value": "Crisp 12MP high-fashion low-key lighting; tests local distraction burn (left arm/watch) + model face sculpting + noir B&W"
+    },
+    {
+      "id": "C09",
+      "file": "Content/a0626-20070618_190911__MG_8400.dng",
+      "resolution": "4368x2912",
+      "category": "Animal/Nature",
+      "scene": "Calico cat sitting on stone garden path surrounded by lush green ferns",
+      "retouch_value": "Crisp 12MP subject+foliage; ideal for Subject Mask on cat, HSL emerald/Japanese foliage shifts, background darkening"
+    },
+    {
+      "id": "C10",
+      "file": "Content/a1468-IMG_5020.dng",
+      "resolution": "4272x2848 (vertical)",
+      "category": "Botanical/Macro",
+      "scene": "Vertical close-up of a bright pink rose & bud against creamy dark green bokeh",
+      "retouch_value": "Crisp 12MP macro botanical (strongly replaces rejected a0616); tests dark botanical chiaroscuro vs clean perfume-ad commercial finish"
+    },
+    {
+      "id": "C11",
+      "file": "Content/a1471-07-07-15-at-23h51m48s-_MG_2179.dng",
+      "resolution": "4368x2912",
+      "category": "Urban/Architecture Dusk",
+      "scene": "Modern glass high-rise tower & dusk city street/lake panorama",
+      "retouch_value": "Crisp 12MP urban dusk architecture with glass reflections; ideal for Teal & Orange sky/reflection masking"
+    },
+    {
+      "id": "C12",
+      "file": "Content/a1595-_DGW6311.dng",
+      "resolution": "4256x2832",
+      "category": "Street/Golden Hour",
+      "scene": "NYC street with blazing golden sunlight reflecting off brick windows, shadowed cars & red neon sign",
+      "retouch_value": "Dynamic 12MP street contrast; ideal for gritty 35mm golden street film, directional flare, deep shadow control"
+    },
+    {
+      "id": "C13",
+      "file": "Content/a1610-08-11-09-at-22h58m42s-_MG_3590.dng",
+      "resolution": "4368x2912 (vertical)",
+      "category": "Architecture/Vertical",
+      "scene": "Upward shot of the Art Deco Chrysler Building spire against blue sky & white clouds",
+      "retouch_value": "Iconic 12MP vertical architecture; ideal for antique olive-sepia vignette/grain OR ultra-crisp silver B&W sky darkening"
+    },
+    {
+      "id": "C14",
+      "file": "Content/a1625-20081226_at_17h39m38__MG_3987.dng",
+      "resolution": "4368x2912",
+      "category": "Portrait/Indoor Family",
+      "scene": "Warm candid indoor family portrait (mother laughing with two children against dark backdrop)",
+      "retouch_value": "Crisp 12MP natural indoor skin tones & soft directional light; ideal for faded matte vintage 35mm portrait look"
+    },
+    {
+      "id": "C15",
+      "file": "Content/a2380-20060208_203256__MG_2849.dng",
+      "resolution": "4368x2912",
+      "category": "Landscape/Long-Exposure",
+      "scene": "Long-exposure silky foggy ocean waves around coastal sea stack rocks in hazy light",
+      "retouch_value": "Stunning 12MP fine-art seascape with heavy haze; huge range from ethereal luminous pastel to stark high-contrast B&W"
+    }
+  ],
+  "excluded": [
+    {
+      "file": "Content/a0616-DSC_0146.dng",
+      "resolution": "3008x2000",
+      "reason_zh": "画面为杂乱平淡的灰绿色灌木细枝，缺乏视觉主体与层次结构，不适合评测局部蒙版、局部光影与高审美风格迁移（已由新加入的高清玫瑰微距 a1468 替代植物类目）。",
+      "reason_en": "Monotonous unfocused grey-green scrub twigs with no clear focal subject or compositional depth; poor fit for evaluating masking, local light shaping, or reference grading (superseded in botanical category by sharp 12MP rose macro a1468)."
+    },
+    {
+      "file": "Content/a1007-DSC_0047-1.dng",
+      "resolution": "3008x2000",
+      "reason_zh": "分辨率偏低（6MP）、地平线轻微歪斜且建筑剪影较暗发闷，与新加入的高清12MP城市场景（a1471 / a1595 / a1610）在题材上冗余。",
+      "reason_en": "Lower 6MP resolution, noticeably tilted skyline, and muddy dark building silhouettes; redundant with sharper 12MP urban/architecture additions (a1471, a1595, a1610)."
+    },
+    {
+      "file": "Content/a2683-_DSC9001.dng",
+      "resolution": "4256x2832",
+      "reason_zh": "画面右侧近1/5被一整块纯黑剪影大楼遮挡且底部城市屋顶大面积死黑，未经裁剪构图失衡，更适合构图裁剪类任务而非纯调色 Track 1/2。",
+      "reason_en": "Right ~18% of frame is blocked by a solid-black building slab with near-pitch-black industrial foreground; compositionally unbalanced without cropping, making it less suitable for pure color-transfer tracks."
+    }
+  ]
+}

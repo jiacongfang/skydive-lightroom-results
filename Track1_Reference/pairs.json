@@ -1,0 +1,381 @@
+{
+  "benchmark": "Skydive Lightroom Computer-Use Benchmark",
+  "track": "Track1_Reference",
+  "description": "16 reference-based Lightroom retouching pairs combining 7 Adobe Lightroom Community edits and 9 Unsplash editorial/analog photographs with 15 screened Content DNGs, systematically covering Global grading, Local lighting/vignette/masking, and Film grain.",
+  "total_tasks": 16,
+  "source_breakdown": {
+    "Adobe Lightroom Community (Discover)": 7,
+    "Unsplash": 9
+  },
+  "pairs": [
+    {
+      "task_id": "T1_01",
+      "content_file": "Content/a0175-KE_-1376.dng",
+      "reference_file": "Track1_Reference/references/ref_01_coastal_moody_teal.jpg",
+      "reference_resolution": "2048x1365",
+      "reference_source": "Adobe Lightroom Community (Discover)",
+      "reference_page_url": "https://lightroom.adobe.com/learn/discover/sm:landscape",
+      "reference_image_url": "https://cdn.cp.adobe.io/content/2/rendition/c7d92ad0-9528-49b5-a05b-e485a395aa1e/version/2/format/jpg/dimension/width/size/2048",
+      "style_name": "Moody Teal & Warm Coastal Split-Tone",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_01_coastal_moody_teal.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a0175-KE_-1376.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_01_coastal_moody_teal.jpg) and faithfully transfer it onto the source RAW image (Content/a0175-KE_-1376.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "深青蓝海水与暖桃金地平线冷暖分离、深沉暗部对比",
+        "local_lighting_mask_vignette": "前景树影压暗构图 + 明显四角暗角 + 海湾雾气/地平线局部冷暖过渡",
+        "grain": "轻微细腻胶片颗粒 (Subtle Fine)"
+      },
+      "evaluation_checklist": [
+        "Global teal/amber split tone",
+        "Strong corner vignette",
+        "Darkened foreground framing",
+        "Fine subtle grain"
+      ]
+    },
+    {
+      "task_id": "T1_02",
+      "content_file": "Content/a0254-JI2E3561.dng",
+      "reference_file": "Track1_Reference/references/ref_02_dusk_violet_harbor.jpg",
+      "reference_resolution": "2048x1535",
+      "reference_source": "Adobe Lightroom Community (Discover)",
+      "reference_page_url": "https://lightroom.adobe.com/learn/discover/sm:landscape",
+      "reference_image_url": "https://cdn.cp.adobe.io/content/2/rendition/bae4dfe6-ffe5-4d5f-bf1d-80bcd5084245/version/1/format/jpg/dimension/width/size/2048",
+      "style_name": "Dramatic Dusk Violet-Copper Harbor",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_02_dusk_violet_harbor.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a0254-JI2E3561.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_02_dusk_violet_harbor.jpg) and faithfully transfer it onto the source RAW image (Content/a0254-JI2E3561.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "浓郁紫铜晚霞云层、深蓝灰暗部、高饱和暖琥珀灯火",
+        "local_lighting_mask_vignette": "天空蒙版压暗并注入紫粉铜调 + 小镇暖灯局部发光提亮 + 明显浓郁暗角",
+        "grain": "轻度电影质感颗粒 (Light Cinematic)"
+      },
+      "evaluation_checklist": [
+        "Violet-copper dusk sky grading",
+        "Sky Mask drama",
+        "Local warm glow on village lights",
+        "Heavy moody vignette"
+      ]
+    },
+    {
+      "task_id": "T1_03",
+      "content_file": "Content/a0282-20060619_125715__MG_9197.dng",
+      "reference_file": "Track1_Reference/references/ref_03_nordic_alpine_spotlight.jpg",
+      "reference_resolution": "1800x1202",
+      "reference_source": "Unsplash",
+      "reference_page_url": "https://unsplash.com/photos/snow-covered-mountain-summit-wH3POmZAsio",
+      "reference_image_url": "https://images.unsplash.com/photo-1543359278-18e6c95a483c?w=1800&q=90&fm=jpg",
+      "style_name": "Dark Stormy Nordic Alpine Spotlight",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_03_nordic_alpine_spotlight.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a0282-20060619_125715__MG_9197.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_03_nordic_alpine_spotlight.jpg) and faithfully transfer it onto the source RAW image (Content/a0282-20060619_125715__MG_9197.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "低饱和冷炭灰蓝、强去朦胧高反差、漆黑风暴天与冷白雪脊",
+        "local_lighting_mask_vignette": "顶部天空深暗线性渐变 + 主峰雪脊强径向聚光提亮 + 重暗角",
+        "grain": "零/极微颗粒干净锐利风光 (Clean Control)"
+      },
+      "evaluation_checklist": [
+        "High Dehaze & desaturated charcoal-slate",
+        "Dark storm Sky Mask",
+        "Radial spotlight on central peak",
+        "Heavy vignette",
+        "Zero-grain crispness"
+      ]
+    },
+    {
+      "task_id": "T1_04",
+      "content_file": "Content/a0329-_MG_1830.dng",
+      "reference_file": "Track1_Reference/references/ref_04_cinestill_emerald_street.jpg",
+      "reference_resolution": "1400x2100",
+      "reference_source": "Unsplash",
+      "reference_page_url": "https://unsplash.com/photos/two-cars-parked-on-the-side-of-the-road-at-night-zvw3xvqYPtg",
+      "reference_image_url": "https://images.unsplash.com/photo-1672874926731-ce64d6586eb2?w=1400&q=85&fm=jpg",
+      "style_name": "Cinestill 800T Emerald-Teal Night Street",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_04_cinestill_emerald_street.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a0329-_MG_1830.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_04_cinestill_emerald_street.jpg) and faithfully transfer it onto the source RAW image (Content/a0329-_MG_1830.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "经典青绿/墨绿暗部偏色、暖钠灯高光光晕、微抬复古暗部",
+        "local_lighting_mask_vignette": "车灯/车身局部暖光晕与主体突出 + 四周暗调压沉自然暗角",
+        "grain": "粗犷明显高感 800T 颗粒 (Heavy Gritty)"
+      },
+      "evaluation_checklist": [
+        "Emerald-teal night shadow cast",
+        "Warm headlight/streetlamp radial glow",
+        "Moody edge darkening",
+        "Heavy high-ISO film grain"
+      ]
+    },
+    {
+      "task_id": "T1_05",
+      "content_file": "Content/a0518-DSC_0113.dng",
+      "reference_file": "Track1_Reference/references/ref_05_portra_golden_portrait.jpg",
+      "reference_resolution": "1800x1012",
+      "reference_source": "Unsplash",
+      "reference_page_url": "https://unsplash.com/photos/young-woman-with-eyes-closed-in-warm-sunset-light-HTZLfLB4sBg",
+      "reference_image_url": "https://images.unsplash.com/photo-1765813102971-47144ca56d03?w=1800&q=90&fm=jpg",
+      "style_name": "Kodak Portra 400 Sunlit Golden Portrait",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_05_portra_golden_portrait.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a0518-DSC_0113.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_05_portra_golden_portrait.jpg) and faithfully transfer it onto the source RAW image (Content/a0518-DSC_0113.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "奶油暖金色夕阳肤色、柔和滚落高光、轻微抬升阴影黑点",
+        "local_lighting_mask_vignette": "逆光金色径向柔光氛围 + 人物面部温柔提亮润色 + 轻微自然暗角",
+        "grain": "真实中等 35mm 胶片颗粒 (Medium Organic)"
+      },
+      "evaluation_checklist": [
+        "Warm creamy golden skin tones",
+        "Rolled highlights & lifted blacks",
+        "Directional sunlit radial glow + Subject face lift",
+        "Organic 35mm grain"
+      ]
+    },
+    {
+      "task_id": "T1_06",
+      "content_file": "Content/a0541-050618_215910__MG_2944.dng",
+      "reference_file": "Track1_Reference/references/ref_06_candlelight_noir_cinema.jpg",
+      "reference_resolution": "1800x2700",
+      "reference_source": "Unsplash",
+      "reference_page_url": "https://unsplash.com/photos/woman-beside-lit-candle-in-dark-51tyQXmV37A",
+      "reference_image_url": "https://images.unsplash.com/photo-1790167860284-25898247a49c?w=1800&q=90&fm=jpg",
+      "style_name": "Moody Candlelight Cinema Noir",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_06_candlelight_noir_cinema.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a0541-050618_215910__MG_2944.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_06_candlelight_noir_cinema.jpg) and faithfully transfer it onto the source RAW image (Content/a0541-050618_215910__MG_2944.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "极暗漆黑环境底调、炙热琥珀红暖烛光、浓郁电影暗部反差",
+        "local_lighting_mask_vignette": "围绕烛光与脸部的强径向局部暖光池 + 极重影院级暗角 + 烛焰高光防过曝",
+        "grain": "明显高感暗光胶片颗粒 (Prominent High-ISO)"
+      },
+      "evaluation_checklist": [
+        "Deep obsidian shadows + fiery amber-red warmth",
+        "Local candlelight radial light pool on faces",
+        "Heavy dark vignette",
+        "Prominent low-light grain"
+      ]
+    },
+    {
+      "task_id": "T1_07",
+      "content_file": "Content/a0622-jmac_MG_5852.dng",
+      "reference_file": "Track1_Reference/references/ref_07_bw_dramatic_tree.jpg",
+      "reference_resolution": "1800x1200",
+      "reference_source": "Unsplash",
+      "reference_page_url": "https://unsplash.com/photos/bare-tree-silhouetted-against-dramatic-cloudy-sky-JP4dnDr5b18",
+      "reference_image_url": "https://images.unsplash.com/photo-1770748723928-b4d3542026f7?w=1800&q=90&fm=jpg",
+      "style_name": "Fine-Art High-Contrast B&W Landscape",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_07_bw_dramatic_tree.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a0622-jmac_MG_5852.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_07_bw_dramatic_tree.jpg) and faithfully transfer it onto the source RAW image (Content/a0622-jmac_MG_5852.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "高反差银盐黑白、压黑风暴云天、深剪影大地与明亮地平线带",
+        "local_lighting_mask_vignette": "强天空蒙版压暗 + 底部前景线性渐变压黑 + 孤树局部提亮 + 强四角暗角",
+        "grain": "经典中粗 Tri-X 黑白颗粒 (Classic Medium B&W)"
+      },
+      "evaluation_checklist": [
+        "High-contrast B&W conversion",
+        "Deep Sky Mask + foreground linear burn",
+        "Luminous horizon & tree separation",
+        "Strong vignette & Tri-X grain"
+      ]
+    },
+    {
+      "task_id": "T1_08",
+      "content_file": "Content/a0623-dvf_031.dng",
+      "reference_file": "Track1_Reference/references/ref_08_fashion_noir_chiaroscuro.jpg",
+      "reference_resolution": "1365x2048",
+      "reference_source": "Adobe Lightroom Community (Discover)",
+      "reference_page_url": "https://lightroom.adobe.com/learn/discover/sm:fashion",
+      "reference_image_url": "https://cdn.cp.adobe.io/content/2/rendition/38bc63d5-e715-4137-9c12-4e569014604c/version/2/format/jpg/dimension/width/size/2048",
+      "style_name": "High-Fashion Noir B&W Chiaroscuro",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_08_fashion_noir_chiaroscuro.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a0623-dvf_031.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_08_fashion_noir_chiaroscuro.jpg) and faithfully transfer it onto the source RAW image (Content/a0623-dvf_031.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "丝绒纯黑背景、瓷白细腻高光肤色、雕塑级时尚黑白反差",
+        "local_lighting_mask_vignette": "模特脸部/眼神局部聚光提亮 + 强聚焦暗角弱化左侧手臂与边缘",
+        "grain": "精致细腻时尚杂志微颗粒 (Fine Editorial)"
+      },
+      "evaluation_checklist": [
+        "Velvety black & porcelain highlight B&W",
+        "Face spotlight mask + left-arm darkening",
+        "Strong dark vignette",
+        "Refined fine grain"
+      ]
+    },
+    {
+      "task_id": "T1_09",
+      "content_file": "Content/a0626-20070618_190911__MG_8400.dng",
+      "reference_file": "Track1_Reference/references/ref_09_forest_emerald_subject.jpg",
+      "reference_resolution": "1365x2048",
+      "reference_source": "Adobe Lightroom Community (Discover)",
+      "reference_page_url": "https://lightroom.adobe.com/learn/discover/sm:animals",
+      "reference_image_url": "https://cdn.cp.adobe.io/content/2/rendition/8e6a20b0-c8be-46d5-8f64-021612c20007/version/1/format/jpg/dimension/width/size/2048",
+      "style_name": "Enchanted Dark Forest Emerald & Subject Pop",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_09_forest_emerald_subject.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a0626-20070618_190911__MG_8400.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_09_forest_emerald_subject.jpg) and faithfully transfer it onto the source RAW image (Content/a0626-20070618_190911__MG_8400.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "深邃低饱和墨绿/橄榄绿树叶 HSL、温暖琥珀橘色主体毛发",
+        "local_lighting_mask_vignette": "主体蒙版提亮猫咪毛色与眼神锐度 + 反转背景蒙版压暗蕨类 + 自然暗角",
+        "grain": "轻微自然纹理颗粒 (Subtle Organic)"
+      },
+      "evaluation_checklist": [
+        "Muted deep emerald/olive Green HSL",
+        "Subject Mask popping cat warmth & eyes",
+        "Inverted Background Mask darkening foliage",
+        "Natural dark vignette"
+      ]
+    },
+    {
+      "task_id": "T1_10",
+      "content_file": "Content/a1468-IMG_5020.dng",
+      "reference_file": "Track1_Reference/references/ref_10_dark_botanical_rose.jpg",
+      "reference_resolution": "1600x2399",
+      "reference_source": "Unsplash",
+      "reference_page_url": "https://unsplash.com/photos/rose-flower-y9AUVqSY2HA",
+      "reference_image_url": "https://images.unsplash.com/photo-1529223720180-6baa28016aa7?w=1800&q=90&fm=jpg",
+      "style_name": "Dark Moody Botanical Chiaroscuro",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_10_dark_botanical_rose.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a1468-IMG_5020.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_10_dark_botanical_rose.jpg) and faithfully transfer it onto the source RAW image (Content/a1468-IMG_5020.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "烟熏干枯莫兰迪淡玫瑰色、低饱和暗炭灰绿背景、哑光微褪黑阶",
+        "local_lighting_mask_vignette": "极强环绕暗角 + 仅花蕊花瓣中心柔和径向提亮 + 暗化散景背景",
+        "grain": "细腻明显哑光复古颗粒 (Fine Matte Film)"
+      },
+      "evaluation_checklist": [
+        "Muted dusty-mauve rose petals & matte charcoal blacks",
+        "Heavy enveloping dark vignette",
+        "Soft radial highlight on central bloom",
+        "Fine matte film grain"
+      ]
+    },
+    {
+      "task_id": "T1_11",
+      "content_file": "Content/a1471-07-07-15-at-23h51m48s-_MG_2179.dng",
+      "reference_file": "Track1_Reference/references/ref_11_teal_orange_skybeams.jpg",
+      "reference_resolution": "1663x2048",
+      "reference_source": "Adobe Lightroom Community (Discover)",
+      "reference_page_url": "https://lightroom.adobe.com/learn/discover/sm:architecture",
+      "reference_image_url": "https://cdn.cp.adobe.io/content/2/rendition/06f9de69-7cce-4ff9-ae2a-47588ff66923/version/1/format/jpg/dimension/width/size/2048",
+      "style_name": "Teal & Orange Dramatic Sky-Beam Cinema",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_11_teal_orange_skybeams.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a1471-07-07-15-at-23h51m48s-_MG_2179.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_11_teal_orange_skybeams.jpg) and faithfully transfer it onto the source RAW image (Content/a1471-07-07-15-at-23h51m48s-_MG_2179.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "经典青橙冷暖分离（冷青蓝云层/暗部 + 暖橘金破云天光）",
+        "local_lighting_mask_vignette": "天空蒙版强化云层冷暖对比 + 斜射丁达尔暖光径向渐变 + 前景城景压暗",
+        "grain": "极干净现代数字电影质感 (Clean Control)"
+      },
+      "evaluation_checklist": [
+        "Signature Teal & Orange split toning",
+        "Sky Mask cloud drama + directional radial warm sky beam",
+        "Darkened foreground linear gradient",
+        "Clean zero-to-minimal grain"
+      ]
+    },
+    {
+      "task_id": "T1_12",
+      "content_file": "Content/a1595-_DGW6311.dng",
+      "reference_file": "Track1_Reference/references/ref_12_35mm_golden_street.jpg",
+      "reference_resolution": "1800x2700",
+      "reference_source": "Unsplash",
+      "reference_page_url": "https://unsplash.com/photos/man-in-black-jacket-sitting-on-black-chair-jSnm2vtl4Ck",
+      "reference_image_url": "https://images.unsplash.com/photo-1618946007679-5011d66fc930?w=1800&q=90&fm=jpg",
+      "style_name": "Gritty 35mm Golden Sunlight Street Film",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_12_35mm_golden_street.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a1595-_DGW6311.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_12_35mm_golden_street.jpg) and faithfully transfer it onto the source RAW image (Content/a1595-_DGW6311.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "炙热琥珀金色阳光高光、深沉有力街道暗部黑阶、温暖怀旧胶片色偏",
+        "local_lighting_mask_vignette": "顺窗光方向的强暖色径向眩光 + 深压暗街道前景边框 + 自然老镜头暗角",
+        "grain": "明显粗粝 35mm 街头胶片颗粒 (Pronounced Gritty)"
+      },
+      "evaluation_checklist": [
+        "Rich golden-amber highlights + deep street blacks",
+        "Directional radial sun glare/flare",
+        "Natural vintage lens vignette",
+        "Pronounced gritty 35mm grain"
+      ]
+    },
+    {
+      "task_id": "T1_13",
+      "content_file": "Content/a1610-08-11-09-at-22h58m42s-_MG_3590.dng",
+      "reference_file": "Track1_Reference/references/ref_13_vintage_olive_architecture.jpg",
+      "reference_resolution": "1365x2048",
+      "reference_source": "Adobe Lightroom Community (Discover)",
+      "reference_page_url": "https://lightroom.adobe.com/learn/discover/sm:architecture",
+      "reference_image_url": "https://cdn.cp.adobe.io/content/2/rendition/1432ad4d-ab98-4c57-b2ba-32274c4370ce/version/1/format/jpg/dimension/width/size/2048",
+      "style_name": "Antique Olive-Sepia Moody Architecture",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_13_vintage_olive_architecture.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a1610-08-11-09-at-22h58m42s-_MG_3590.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_13_vintage_olive_architecture.jpg) and faithfully transfer it onto the source RAW image (Content/a1610-08-11-09-at-22h58m42s-_MG_3590.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "高度低饱和复古冷橄榄-棕褐色调、厚重阴郁建筑纹理与清晰度",
+        "local_lighting_mask_vignette": "重度复古四角暗角 + 天空蒙版压暗云天 + 塔尖建筑局部微反差雕琢",
+        "grain": "鲜明复古胶片粗颗粒 (Prominent Vintage)"
+      },
+      "evaluation_checklist": [
+        "Desaturated antique olive-sepia tint",
+        "Heavy vintage corner vignette",
+        "Darkened Sky Mask + architectural clarity",
+        "Prominent vintage film grain"
+      ]
+    },
+    {
+      "task_id": "T1_14",
+      "content_file": "Content/a1625-20081226_at_17h39m38__MG_3987.dng",
+      "reference_file": "Track1_Reference/references/ref_14_matte_vintage_portrait.jpg",
+      "reference_resolution": "1800x1234",
+      "reference_source": "Unsplash",
+      "reference_page_url": "https://unsplash.com/photos/a-woman-leaning-against-a-pole-in-front-of-a-train-station-GLFscj-U218",
+      "reference_image_url": "https://images.unsplash.com/photo-1646776186375-5263873b144b?w=1800&q=90&fm=jpg",
+      "style_name": "Faded Matte 35mm Nostalgic Portrait",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_14_matte_vintage_portrait.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a1625-20081226_at_17h39m38__MG_3987.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_14_matte_vintage_portrait.jpg) and faithfully transfer it onto the source RAW image (Content/a1625-20081226_at_17h39m38__MG_3987.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "明显抬起的哑光曲线黑点（褪色感）、冷青橄榄暗部、温柔自然肤色",
+        "local_lighting_mask_vignette": "人脸自然窗光方向局部轻提 + 柔和复古暗角压暗周边环境",
+        "grain": "强烈真实复古 35mm 颗粒 (Strong Analog)"
+      },
+      "evaluation_checklist": [
+        "Lifted matte black curve toe",
+        "Muted cool-olive shadow cast + natural skin",
+        "Soft local face light lift + gentle vignette",
+        "Strong authentic analog film grain"
+      ]
+    },
+    {
+      "task_id": "T1_15",
+      "content_file": "Content/a2380-20060208_203256__MG_2849.dng",
+      "reference_file": "Track1_Reference/references/ref_15_airy_luminous_mist.jpg",
+      "reference_resolution": "2048x1365",
+      "reference_source": "Adobe Lightroom Community (Discover)",
+      "reference_page_url": "https://lightroom.adobe.com/learn/discover/sm:landscape",
+      "reference_image_url": "https://cdn.cp.adobe.io/content/2/rendition/0a66a9a0-0d12-4b18-a76e-0fb458a2ece7/version/2/format/jpg/dimension/width/size/2048",
+      "style_name": "Luminous Cyan-Gold Fine-Art Mist Landscape",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_15_airy_luminous_mist.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a2380-20060208_203256__MG_2849.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_15_airy_luminous_mist.jpg) and faithfully transfer it onto the source RAW image (Content/a2380-20060208_203256__MG_2849.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "通透清澈天青蓝 + 暖桃金晨光云雾、精准去朦胧兼顾丝滑雾感",
+        "local_lighting_mask_vignette": "礁石局部纹理与微暖高光提亮 + 保留水雾柔和感 + 零压抑暗角",
+        "grain": "零颗粒洁净风光画册质感 (Zero-Grain Control)"
+      },
+      "evaluation_checklist": [
+        "Crisp luminous cyan-blue + warm peach sunlit highlights",
+        "Selective clarity/warmth on rocks preserving misty softness",
+        "Zero heavy dark vignette",
+        "Clean zero-grain render"
+      ]
+    },
+    {
+      "task_id": "T1_16",
+      "content_file": "Content/a0254-JI2E3561.dng",
+      "reference_file": "Track1_Reference/references/ref_16_japanese_pastel_film.jpg",
+      "reference_resolution": "1800x2700",
+      "reference_source": "Unsplash",
+      "reference_page_url": "https://unsplash.com/photos/road-near-house-VEwNnI2KF6U",
+      "reference_image_url": "https://images.unsplash.com/photo-1570539946114-cc5e95844aaa?w=1800&q=90&fm=jpg",
+      "style_name": "Airy Japanese Pastel Fuji 400H (Cross-Mood Test)",
+      "prompt_zh": "请分析参考图（Track1_Reference/references/ref_16_japanese_pastel_film.jpg）的完整摄影风格，并将其系统性地迁移到源 RAW 图（Content/a0254-JI2E3561.dng）上。注意不仅要还原全局影调、色温与色彩分级，还要准确还原参考图的局部光影塑造、暗角强弱、天空/主体蒙版分离感，以及胶片颗粒的粗细与强度（若参考图干净无颗粒或无暗角，请勿强行添加）。",
+      "prompt_en": "Analyze the complete photographic look of the reference image (Track1_Reference/references/ref_16_japanese_pastel_film.jpg) and faithfully transfer it onto the source RAW image (Content/a0254-JI2E3561.dng) in Adobe Lightroom. Match not only global exposure, tone curve, white balance, and color grading, but also local light shaping, vignette strength, sky/subject masking separation, and film grain character (if the reference is clean/zero-grain or vignette-free, respect that restraint).",
+      "target_dimensions": {
+        "global": "高调日系空气感淡青天色、奶白暖桃高光、极低反差轻抬阴影（跨情绪迁移：将暮色圣托里尼转为通透淡彩日系胶片）",
+        "local_lighting_mask_vignette": "严禁黑边暗角（明亮通透边缘）+ 天空蒙版转粉青淡彩 + 柔和全局匀光",
+        "grain": "均匀细腻日系胶片颗粒 (Delicate Fine-Medium)"
+      },
+      "evaluation_checklist": [
+        "High-key pastel cyan-mint & creamy warm highlights",
+        "Cross-mood transformation from dusk to airy pastel",
+        "Zero dark vignette control",
+        "Delicate even Japanese film grain"
+      ]
+    }
+  ]
+}

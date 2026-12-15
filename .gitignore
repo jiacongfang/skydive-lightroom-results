@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.pyc
+.viewer_cache/
+
+# Raw camera binaries (pre-converted 2048px JPEGs live under web_assets/ for Linux/Streamlit Cloud)
+Content/
+*.dng
+*.DNG
+*.cr2
+*.CR2
+*.cr3
+*.CR3
+*.nef
+*.NEF
+*.arw
+*.ARW
+*.raf
+*.RAF
+*.orf
+*.ORF

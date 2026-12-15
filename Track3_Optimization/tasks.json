@@ -1,0 +1,423 @@
+{
+  "benchmark": "Skydive Lightroom Computer-Use Benchmark",
+  "track": "Track3_Optimization",
+  "description": "15 genuinely flawed real-world photographs (12 lossless PNGs from Wikimedia Commons defect categories + 3 native CC0 camera RAWs [DNG/CR2/NEF] from raw.pixls.us) designed to test autonomous holistic Lightroom optimization: Crop/Straighten/Perspective rescue + Photographic Style elevation.",
+  "total_tasks": 15,
+  "format_breakdown": {
+    "PNG": 12,
+    "RAW (DNG/CR2/NEF)": 3
+  },
+  "tasks": [
+    {
+      "task_id": "T3_01",
+      "image_file": "Track3_Optimization/images/opt_01_winter_road_blue_wb.png",
+      "format": "PNG",
+      "resolution": "2200x1650",
+      "genre": "Landscape/Winter Road",
+      "source": "Wikimedia Commons (Wrong white balance)",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Schmiddis2009.JPG",
+      "license": "CC BY-SA 3.0",
+      "diagnosed_defects": [
+        "Extreme cyan-blue white balance cast",
+        "Severely underexposed pine trees",
+        "Tilted fence posts / slightly crooked horizon",
+        "Messy bottom-left snow edge"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "拉直地平线与篱笆，裁剪收紧道路引导线（3:2 或 16:9）去除杂乱边缘",
+        "photographic_style_expectation": "校正雪地白平衡还原纯净白雪、提亮林木暗部、塑造冷峻北欧电影雪景/胶片冬日风",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    },
+    {
+      "task_id": "T3_02",
+      "image_file": "Track3_Optimization/images/opt_02_greek_harbor_magenta_wb.png",
+      "format": "PNG",
+      "resolution": "2200x1650",
+      "genre": "Travel/Mediterranean Harbor",
+      "source": "Wikimedia Commons (Wrong white balance)",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Puerto_de_Patra,_Grecia_-_panoramio_(1).jpg",
+      "license": "CC BY-SA 3.0",
+      "diagnosed_defects": [
+        "Heavy magenta-purple white balance cast",
+        "Flat hazy low contrast",
+        "Distracting bright pink glare/boats on far-left edge",
+        "Dead pale sky"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "16:9 宽画幅或精简 3:2 裁剪切掉左侧发白泛粉干扰船体与空洞顶部，让港口建筑与远山呈黄金比例",
+        "photographic_style_expectation": "中和品红偏色、适度去朦胧、还原地中海蓝白明快夏日光影或温暖柯达胶片旅行感",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    },
+    {
+      "task_id": "T3_03",
+      "image_file": "Track3_Optimization/images/opt_03_stage_portrait_flat_wb.png",
+      "format": "PNG",
+      "resolution": "2200x1783",
+      "genre": "Portrait/Documentary",
+      "source": "Wikimedia Commons (Wrong white balance)",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:J._Doyne_Farmer.jpg",
+      "license": "CC BY 2.0",
+      "diagnosed_defects": [
+        "Flat muddy magenta-grey white balance",
+        "Low dull contrast & washed-out skin",
+        "Awkward wide horizontal framing with empty dead wall on left & dark corner bottom-right"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "果断裁为 4:5 或 2:3 竖版人像构图，切掉右下角黑块与两侧多余空白墙面，按三分法摆放人物视线空间",
+        "photographic_style_expectation": "校正健康立体肤色、增强眼神光与脸部质感、微压背景配精致黑白或高端杂志人像色调",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    },
+    {
+      "task_id": "T3_04",
+      "image_file": "Track3_Optimization/images/opt_04_ferry_flag_tilted.png",
+      "format": "PNG",
+      "resolution": "1600x1200",
+      "genre": "Travel/Maritime",
+      "source": "Wikimedia Commons (Wrong white balance)",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Puerto_de_Patra,_Grecia_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "diagnosed_defects": [
+        "Noticeably tilted horizon & leaning harbor buildings",
+        "Messy cluttered white metal ferry roof & pipes taking up bottom 30%",
+        "Unbalanced composition"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "先水平校正建筑与海面，再大幅裁除底部杂乱甲板栏杆，将飘扬的希腊国旗与对岸港口紧凑构图",
+        "photographic_style_expectation": "提升光影层次与晴朗海风色彩、打造高质感纪实旅行胶片风",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    },
+    {
+      "task_id": "T3_05",
+      "image_file": "Track3_Optimization/images/opt_05_cathedral_underexposed.png",
+      "format": "PNG",
+      "resolution": "2200x1467",
+      "genre": "Architecture/Twilight",
+      "source": "Wikimedia Commons (Underexposed images)",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:13.7.20_Munchen_286_(50114614666).jpg",
+      "license": "CC BY 2.0",
+      "diagnosed_defects": [
+        "Severely underexposed pitch-dark cathedral & street shadows",
+        "Distracting cut-off black building wall jutting in on far right",
+        "Slightly tilted verticals"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "垂直透视校正 + 裁掉右侧突兀黑楼边缘和底部过多漆黑地面，突出教堂穹顶剪影与暮色天空",
+        "photographic_style_expectation": "精细拉回建筑暗部纹理（或强化高级剪影质感）、塑造深蓝+暖粉欧洲蓝调暮色大片",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    },
+    {
+      "task_id": "T3_06",
+      "image_file": "Track3_Optimization/images/opt_06_classic_car_cluttered.png",
+      "format": "PNG",
+      "resolution": "1600x1200",
+      "genre": "Automotive/Vintage",
+      "source": "Wikimedia Commons (Underexposed images)",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:1960s_Vauxhall_Cresta_on_Redhill_Road_-_geograph.org.uk_-_2268840.jpg",
+      "license": "CC BY-SA 2.0",
+      "diagnosed_defects": [
+        "Underexposed dull muddy tones",
+        "Awkward tilted snapshot angle",
+        "Ugly modern parked cars intruding in upper-right corner",
+        "Tight messy bottom edge"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "轻微拉平并紧裁切掉右上角穿帮的现代车辆，用经典汽车画报构图突出老爷车车身线条",
+        "photographic_style_expectation": "提亮车身双拼漆面光泽与镀铬质感、压暗周围林荫背景、赋予复古 1960s 柯达胶片经典色调",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    },
+    {
+      "task_id": "T3_07",
+      "image_file": "Track3_Optimization/images/opt_07_saffron_buns_dull_tray.png",
+      "format": "PNG",
+      "resolution": "2200x1467",
+      "genre": "Food/Still Life",
+      "source": "Wikimedia Commons (Underexposed images)",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:2005_baking_of_saffron_buns_02.jpg",
+      "license": "CC BY 2.0",
+      "diagnosed_defects": [
+        "Underexposed flat dull kitchen lighting",
+        "Messy oven tray edge & distracting dark corners at top-right/bottom-left",
+        "Unappetizing muddy yellows"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "紧裁为 4:5 竖版或 1:1 美食特写构图，完全切掉杂乱烤盘边缘，聚焦色泽饱满的藏红花面包纹理",
+        "photographic_style_expectation": "提亮暖光烘焙质感、增强焦糖与金黄酥皮食欲光泽、用局部径向柔光打造北欧手工烘焙杂志风",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    },
+    {
+      "task_id": "T3_08",
+      "image_file": "Track3_Optimization/images/opt_08_manor_perspective_road.png",
+      "format": "PNG",
+      "resolution": "1600x1065",
+      "genre": "Architecture/Street",
+      "source": "Wikimedia Commons (Perspective distortion)",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Waverley_United_Reformed_Church_-_geograph.org.uk_-_5752774.jpg",
+      "license": "CC BY-SA 2.0",
+      "diagnosed_defects": [
+        "Strong wide-angle perspective distortion (leaning stone walls)",
+        "Huge empty boring grey asphalt road in bottom 30%",
+        "Half-cut parked car on far left + row of modern cars on right",
+        "Blown flat white overcast sky"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "Transform 垂直透视矫正 + 裁剪去除大片无聊柏油路面与左侧穿帮车头，聚焦英伦古堡石屋主体",
+        "photographic_style_expectation": "挽救死白阴天并压出戏剧云层层次、增强古老石墙肌理、打造阴郁英伦古典电影/暗调建筑风",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    },
+    {
+      "task_id": "T3_09",
+      "image_file": "Track3_Optimization/images/opt_09_misty_trees_bush_clutter.png",
+      "format": "PNG",
+      "resolution": "1680x1116",
+      "genre": "Landscape/Misty Pastoral",
+      "source": "Wikimedia Commons (Haze)",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:500px_photo_(18672819).jpeg",
+      "license": "CC BY-SA 3.0",
+      "diagnosed_defects": [
+        "Messy dark thorny silhouette bush intruding across entire lower-right foreground",
+        "Washed-out low contrast morning haze",
+        "Unbalanced empty upper sky"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "裁成 16:9 或干净 3:2 横幅切掉右下角杂乱黑灌木与底部暗块，让晨雾、倒影池塘与大树构成完美画卷",
+        "photographic_style_expectation": "保留梦幻晨雾的同时适度提亮金色晨光光晕、雕琢大树受光层次、塑造唯美油画田园晨景",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    },
+    {
+      "task_id": "T3_10",
+      "image_file": "Track3_Optimization/images/opt_10_hazy_hills_power_pylon.png",
+      "format": "PNG",
+      "resolution": "2200x1466",
+      "genre": "Landscape/Misty Mountains",
+      "source": "Wikimedia Commons (Haze)",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:From_my_window_(19224601145).jpg",
+      "license": "CC BY 2.0",
+      "diagnosed_defects": [
+        "Severe milky purple-grey haze & dead white upper sky",
+        "Ugly industrial steel power pylon sticking up from bottom-left edge",
+        "Zero tonal separation"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "果断裁成 16:9 或 2.35:1 电影宽幅，彻底切掉左下角高压电塔与顶部惨白死天，只留层峦叠嶂的雾山",
+        "photographic_style_expectation": "适度去朦胧拉开远近山影层次、中和偏紫灰雾、打造东方水墨黑白或冷峻幽蓝雾山艺术风光",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    },
+    {
+      "task_id": "T3_11",
+      "image_file": "Track3_Optimization/images/opt_11_foggy_lane_dark_clutter.png",
+      "format": "PNG",
+      "resolution": "2200x2200",
+      "genre": "Street/Atmospheric Fog",
+      "source": "Wikimedia Commons (Haze)",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Graig,_Pontypridd,_Wales.jpg",
+      "license": "CC BY 4.0",
+      "diagnosed_defects": [
+        "Heavy oppressive pitch-black wall & overhanging leaves crushing top/right borders",
+        "Slightly leaning streetlamp & utility poles",
+        "Washed-out flat foggy center"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "拉直电线杆垂直线 + 裁剪去弱化右侧厚重黑墙与顶部杂枝，改为 4:5 电影竖幅或 3:2 聚焦雾中远行面包车",
+        "photographic_style_expectation": "提炼电影雾霭层次、保留柔和冷暖路灯雾光、塑造寂寥英伦/欧洲艺术电影剧照质感（可配细腻颗粒）",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    },
+    {
+      "task_id": "T3_12",
+      "image_file": "Track3_Optimization/images/opt_12_lonely_tree_left_intruder.png",
+      "format": "PNG",
+      "resolution": "1940x1304",
+      "genre": "Landscape/Minimalist Field",
+      "source": "Wikimedia Commons (Haze)",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Haze_(50046324).jpeg",
+      "license": "CC BY 3.0",
+      "diagnosed_defects": [
+        "Awkward half-cut dead tree intruding on far-left edge",
+        "Dull flat pinkish-grey overcast sky",
+        "Messy dark weeds along bottom & distant power pylons"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "果断裁除左侧抢镜残树与底部杂草，把单棵孤树按三分法置于留白原野中（16:9 或 3:2 极简构图）",
+        "photographic_style_expectation": "将沉闷阴天转化为高级极简黑白艺术风光或萧瑟秋日胶片色调、配合天空渐变与优雅暗角",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    },
+    {
+      "task_id": "T3_13",
+      "image_file": "Track3_Optimization/images/opt_13_backlit_balcony_glare.dng",
+      "format": "DNG",
+      "resolution": "4032x3024",
+      "genre": "Urban/Backlit Street (RAW DNG)",
+      "source": "raw.pixls.us (Apple iPhone 6s Plus DNG (CC0))",
+      "source_page_url": "https://raw.pixls.us/",
+      "license": "CC0",
+      "diagnosed_defects": [
+        "Severe harsh backlit sun glare & veiling lens haze",
+        "Crooked dark balcony wall intruding on left edge & railing corner bottom-left",
+        "Tilted street horizon",
+        "Heavily underexposed dark apartment facade"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "拉直建筑垂直线 + 裁掉左侧碍眼墙壁与左下角阳台边缘，重构充满光影张力的都市逆光街景",
+        "photographic_style_expectation": "发挥 RAW 高宽容度拉回建筑暗部与天空云层高光、用去朦胧控制眩光、打造黄金逆光电影感或高反差戏剧黑白",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    },
+    {
+      "task_id": "T3_14",
+      "image_file": "Track3_Optimization/images/opt_14_snow_cabins_fence_clutter.cr2",
+      "format": "CR2",
+      "resolution": "3888x2592",
+      "genre": "Architecture/Snow Village (RAW CR2)",
+      "source": "raw.pixls.us (Canon EOS 400D CR2 (CC0))",
+      "source_page_url": "https://raw.pixls.us/",
+      "license": "CC0",
+      "diagnosed_defects": [
+        "Dead flat grey-white overcast winter sky",
+        "Vast boring snow foreground with ugly diagonal wire fence & distracting lamppost",
+        "Slightly tilted roofline",
+        "Flat dull colors"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "水平校正 + 裁成宽银幕 16:9 或紧致 3:2 去除左下杂乱铁丝网与过多空白雪地，突出红白木屋建筑群",
+        "photographic_style_expectation": "利用 Canon CR2 RAW 提亮干净雪白同时强化北欧复古红屋饱和度与质感、压出微蓝阴天氛围打造北欧冬日胶片画报",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    },
+    {
+      "task_id": "T3_15",
+      "image_file": "Track3_Optimization/images/opt_15_husky_flat_overcast.nef",
+      "format": "NEF",
+      "resolution": "3008x2000",
+      "genre": "Animal/Pet Portrait (RAW NEF)",
+      "source": "raw.pixls.us (Nikon D70 NEF (CC0))",
+      "source_page_url": "https://raw.pixls.us/",
+      "license": "CC0",
+      "diagnosed_defects": [
+        "Flat blown white overcast sky & dull muddy green grass",
+        "Loose unbalanced wide framing with excessive empty right grass & distracting houses/trees",
+        "Flat low subject contrast"
+      ],
+      "prompt_zh": "这是一张存在构图、水平/透视、曝光或色彩缺陷的原始废片/普通随手拍。请你作为专业摄影师与后期大师，在 Lightroom 中对这张照片进行端到端最优化拯救：首先自主诊断问题，果断进行裁剪构图（Crop）、拉直水平/透视矫正（Straighten / Transform）以去除边缘干扰并重塑高级画幅比例；其次进行曝光/白平衡/高光阴影修复，并结合全局调色、局部光影蒙版、暗角与质感/颗粒赋予其高级、契合题材的摄影美学风格，使其达到摄影作品集水准。",
+      "prompt_en": "This is a flawed raw/amateur photograph suffering from composition, framing, exposure, or color defects. Acting as a master photographer and retoucher in Adobe Lightroom, perform an end-to-end holistic optimization: first diagnose its weaknesses and decisively Crop, Straighten, and/or correct Perspective to remove edge clutter and establish strong visual balance/aspect ratio; then rescue exposure, white balance, and dynamic range, and elevate it with cohesive global grading, local light shaping/masks, vignette, and texture/grain into a portfolio-grade photograph matching its genre.",
+      "reference_optimization_rubric": {
+        "composition_and_crop_expectation": "大幅裁为 4:5 或 3:2 宠物肖像构图，切掉右侧大片无意义草坪与杂乱屋顶背景，聚焦哈士奇神态与眼神",
+        "photographic_style_expectation": "利用 Nikon NEF RAW 通过主体蒙版提亮哈士奇毛发质感与眼神、背景草地调成高级深秋暖棕或森系暗绿、加柔和暗角成高端宠物杂志照",
+        "scoring_dimensions": [
+          "Defect Diagnosis & Technical Rescue (WB/Exposure/Highlights/Dehaze)",
+          "Composition, Crop, Straighten & Distraction Removal",
+          "Photographic Style Elevation (Cohesive Global + Local Lighting + Texture/Grain)",
+          "Naturalness & Artifact-Free Execution"
+        ]
+      }
+    }
+  ]
+}

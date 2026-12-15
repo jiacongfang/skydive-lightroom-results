@@ -1,0 +1,21 @@
+{
+  "benchmark_name": "Skydive: Comprehensive Adobe Lightroom Computer-Use Benchmark",
+  "version": "1.0.0",
+  "created_date": "2026-12-15",
+  "workspace_root": "/Users/fangjiacong/Desktop/PhD/CVPR27-PhotoMaster/Skydive",
+  "summary": {
+    "content_pool_inspected": 18,
+    "content_pool_selected": 15,
+    "content_pool_excluded": 3,
+    "track1_reference_tasks": 16,
+    "track2_text_instruction_tasks": 24,
+    "track3_optimization_tasks": 15,
+    "total_benchmark_tasks": 55
+  },
+  "tracks": {
+    "content_screening": "content_screening.json",
+    "track1_reference": "Track1_Reference/pairs.json",
+    "track2_text_instruction": "Track2_TextInstruction/instructions.json",
+    "track3_optimization": "Track3_Optimization/tasks.json"
+  }
+}
